@@ -82,8 +82,6 @@ const SignUp = () => {
   return (
     <main className={`min-h-screen flex items-center justify-center px-4 py-12 ${currentTheme.bg} ${currentTheme.text} transition-colors duration-300`}>
       <div className={`w-full max-w-md p-8 rounded-lg shadow-lg ${currentTheme.cardBg} border ${currentTheme.border} transition-colors duration-300`}>
-        <Toaster position="top-center"
-          reverseOrder={false} />
         <div className="text-center mb-8">
           <h1 className="text-3xl font-bold mb-2">
             <span className="text-blue-600">MERN</span>

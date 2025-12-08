@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { Toaster, toast } from "react-hot-toast";
+import { toast } from "react-hot-toast";
 import { Routes, Route, useNavigate } from 'react-router-dom'
 import SignIn from './Pages/SignIn';
 import SignUp from './Pages/SignUp';
@@ -115,7 +115,7 @@ const App = () => {
   return (
 
     <>
-      <Toaster position="top-right" theme={darkMode ? "dark" : "light"} richColors duration={2000} />
+      {/* Global Toaster is mounted in main.jsx (position: top-center) */}
 
       {!visible && role !== 'admin' && <Header />}
       <Routes>
